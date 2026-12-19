@@ -1,12 +1,12 @@
-<a href="https://himelmahdi.vercel.app"><img src="assets/site-hero-dark.svg?v=4#gh-dark-mode-only" alt="Himel Hasan. Full-stack developer and computer-use agent expert. I build computer-use agents that do real work on your computer." width="100%"><img src="assets/site-hero-light.svg?v=4#gh-light-mode-only" alt="Himel Hasan. Full-stack developer and computer-use agent expert. I build computer-use agents that do real work on your computer." width="100%"></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-hero-dark.svg?v=5"><img src="assets/site-hero-light.svg?v=5" alt="Himel Hasan. Full-stack developer and computer-use agent expert. I build computer-use agents that do real work on your computer." width="100%"></picture></a>
 
 <p align="center"><b><a href="https://himelmahdi.vercel.app">Portfolio</a></b> · <b><a href="https://www.linkedin.com/in/himelmhasan">LinkedIn</a></b> · <b><a href="https://x.com/himelmhasan">X</a></b> · <b><a href="mailto:himelmahdihasan@gmail.com">Email</a></b></p>
 
-<img src="assets/site-hdr-demo-dark.svg?v=4#gh-dark-mode-only" alt="How an agent uses a computer. Watch the loop: observe, plan, act, verify." width="100%"><img src="assets/site-hdr-demo-light.svg?v=4#gh-light-mode-only" alt="How an agent uses a computer. Watch the loop: observe, plan, act, verify." width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-hdr-demo-dark.svg?v=5"><img src="assets/site-hdr-demo-light.svg?v=5" alt="How an agent uses a computer. Watch the loop: observe, plan, act, verify." width="100%"></picture>
 
 <div align="center">
 
-<img src="assets/demo-dark.svg?v=4#gh-dark-mode-only" alt="Animated illustration of a computer-use agent: it observes the screen, plans, clicks and types, then verifies the result." width="100%"><img src="assets/demo-light.svg?v=4#gh-light-mode-only" alt="Animated illustration of a computer-use agent: it observes the screen, plans, clicks and types, then verifies the result." width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.svg?v=5"><img src="assets/demo-light.svg?v=5" alt="Animated illustration of a computer-use agent: it observes the screen, plans, clicks and types, then verifies the result." width="100%"></picture>
 
 </div>
 
@@ -25,28 +25,28 @@ A computer-use agent works like a careful person at a keyboard. It **looks** at 
 
 </details>
 
-<img src="assets/site-hdr-work-dark.svg?v=4#gh-dark-mode-only" alt="Things I've built. A stack of apps for macOS, iOS and the desktop, a thesis, and a few research projects." width="100%"><img src="assets/site-hdr-work-light.svg?v=4#gh-light-mode-only" alt="Things I've built. A stack of apps for macOS, iOS and the desktop, a thesis, and a few research projects." width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-hdr-work-dark.svg?v=5"><img src="assets/site-hdr-work-light.svg?v=5" alt="Things I've built. A stack of apps for macOS, iOS and the desktop, a thesis, and a few research projects." width="100%"></picture>
 
 <table>
 <tr>
-<td width="50%"><a href="https://meridiusai.vercel.app"><img src="assets/site-card-meridius-dark.svg?v=4#gh-dark-mode-only" alt="Meridius" width="100%"><img src="assets/site-card-meridius-light.svg?v=4#gh-light-mode-only" alt="Meridius" width="100%"></a></td>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/site-card-lumina-dark.svg?v=4#gh-dark-mode-only" alt="Lumina" width="100%"><img src="assets/site-card-lumina-light.svg?v=4#gh-light-mode-only" alt="Lumina" width="100%"></a></td>
+<td width="50%"><a href="https://meridiusai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-meridius-dark.svg?v=5"><img src="assets/site-card-meridius-light.svg?v=5" alt="Meridius" width="100%"></picture></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-lumina-dark.svg?v=5"><img src="assets/site-card-lumina-light.svg?v=5" alt="Lumina" width="100%"></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/site-card-scalify-dark.svg?v=4#gh-dark-mode-only" alt="Scalify" width="100%"><img src="assets/site-card-scalify-light.svg?v=4#gh-light-mode-only" alt="Scalify" width="100%"></a></td>
-<td width="50%"><a href="https://getfazr.vercel.app"><img src="assets/site-card-fazr-dark.svg?v=4#gh-dark-mode-only" alt="Fazr" width="100%"><img src="assets/site-card-fazr-light.svg?v=4#gh-light-mode-only" alt="Fazr" width="100%"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-scalify-dark.svg?v=5"><img src="assets/site-card-scalify-light.svg?v=5" alt="Scalify" width="100%"></picture></a></td>
+<td width="50%"><a href="https://getfazr.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-fazr-dark.svg?v=5"><img src="assets/site-card-fazr-light.svg?v=5" alt="Fazr" width="100%"></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/site-card-rise-dark.svg?v=4#gh-dark-mode-only" alt="Rise" width="100%"><img src="assets/site-card-rise-light.svg?v=4#gh-light-mode-only" alt="Rise" width="100%"></a></td>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/site-card-nexar-dark.svg?v=4#gh-dark-mode-only" alt="Nexar" width="100%"><img src="assets/site-card-nexar-light.svg?v=4#gh-light-mode-only" alt="Nexar" width="100%"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-rise-dark.svg?v=5"><img src="assets/site-card-rise-light.svg?v=5" alt="Rise" width="100%"></picture></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-nexar-dark.svg?v=5"><img src="assets/site-card-nexar-light.svg?v=5" alt="Nexar" width="100%"></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/site-card-music-dark.svg?v=4#gh-dark-mode-only" alt="MusicContextAI" width="100%"><img src="assets/site-card-music-light.svg?v=4#gh-light-mode-only" alt="MusicContextAI" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/hasanhimel/sentra"><img src="assets/site-card-sentra-dark.svg?v=4#gh-dark-mode-only" alt="Sentra" width="100%"><img src="assets/site-card-sentra-light.svg?v=4#gh-light-mode-only" alt="Sentra" width="100%"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-music-dark.svg?v=5"><img src="assets/site-card-music-light.svg?v=5" alt="MusicContextAI" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/hasanhimel/sentra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-sentra-dark.svg?v=5"><img src="assets/site-card-sentra-light.svg?v=5" alt="Sentra" width="100%"></picture></a></td>
 </tr>
 </table>
 
-<img src="assets/site-small-dark.svg?v=4#gh-dark-mode-only" alt="And some smaller projects: Obesity Level Classification, Mini-Minecraft, Agro-Consultation, Hotel Management." width="100%"><img src="assets/site-small-light.svg?v=4#gh-light-mode-only" alt="And some smaller projects: Obesity Level Classification, Mini-Minecraft, Agro-Consultation, Hotel Management." width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-small-dark.svg?v=5"><img src="assets/site-small-light.svg?v=5" alt="And some smaller projects: Obesity Level Classification, Mini-Minecraft, Agro-Consultation, Hotel Management." width="100%"></picture>
 
 ## More about me
 
@@ -90,10 +90,10 @@ A computer-use agent works like a careful person at a keyboard. It **looks** at 
 
 </details>
 
-<a href="mailto:himelmahdihasan@gmail.com"><img src="assets/site-contact-dark.svg?v=4#gh-dark-mode-only" alt="Hiring, or just want to chat? Say hi. himelmahdihasan@gmail.com" width="100%"><img src="assets/site-contact-light.svg?v=4#gh-light-mode-only" alt="Hiring, or just want to chat? Say hi. himelmahdihasan@gmail.com" width="100%"></a>
+<a href="mailto:himelmahdihasan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-contact-dark.svg?v=5"><img src="assets/site-contact-light.svg?v=5" alt="Hiring, or just want to chat? Say hi. himelmahdihasan@gmail.com" width="100%"></picture></a>
 
 <p align="center"><a href="https://github.com/hasanhimel">GitHub</a> · <a href="https://www.linkedin.com/in/himelmhasan">LinkedIn</a> · <a href="https://x.com/himelmhasan">X</a> · <a href="https://himelmahdi.vercel.app">Portfolio</a> · <a href="https://meridiusai.vercel.app">Meridius</a></p>
 
-<img src="assets/site-footer-dark.svg?v=4#gh-dark-mode-only" alt="himel" width="100%"><img src="assets/site-footer-light.svg?v=4#gh-light-mode-only" alt="himel" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-footer-dark.svg?v=5"><img src="assets/site-footer-light.svg?v=5" alt="himel" width="100%"></picture>
 
 <p align="center"><sub>© 2026 Himel Hasan. The design follows <a href="https://himelmahdi.vercel.app">himelmahdi.vercel.app</a>: square dither dots, Geist, Geist Mono and Instrument Serif (SIL Open Font License). The images are generated by <code>scripts/build_site.py</code>; the hero is a dither of the portrait on my portfolio.</sub></p>
