@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/hero-dark.svg#gh-dark-mode-only" alt="Himel Hasan, software engineer. I build computer-use agents and native apps end to end."><img src="assets/hero-light.svg#gh-light-mode-only" alt="Himel Hasan, software engineer. I build computer-use agents and native apps end to end.">
+<img src="assets/hero-dark.svg#gh-dark-mode-only" alt="Himel Hasan, full-stack developer. I build web, mobile and desktop apps end to end, including computer-use agents."><img src="assets/hero-light.svg#gh-light-mode-only" alt="Himel Hasan, full-stack developer. I build web, mobile and desktop apps end to end, including computer-use agents.">
 
 **[Portfolio](https://himelmahdi.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/himelmhasan)** · **[X](https://x.com/himelmhasan)** · **[Email](mailto:himelmahdihasan@gmail.com)**
 
 </div>
 
-I'm Himel Hasan, a software engineer and final-year CS student at BRAC University in Dhaka. I build computer-use agents and native macOS and iOS apps end to end, and I like measuring them: my main project, Meridius, reached 90% task success on a 29-task suite I wrote, at about $0.001 per task.
+I'm Himel Hasan, a full-stack developer and final-year CS student at BRAC University in Dhaka. I build web, desktop and native macOS and iOS apps end to end, including computer-use agents, and I like measuring them: my main project, Meridius, reached 90% task success on a 29-task suite I wrote, at about $0.001 per task.
 
-I'm **open to tech roles in Bangladesh and remote**: software, AI and automation, web, data, QA, DevOps. I graduate in January 2027.
+I'm **open to tech roles in Bangladesh and remote**: full-stack and software development, web, AI and automation, data, QA, DevOps. I graduate in January 2027.
 
 <div align="center"><img src="assets/divider-dark.svg#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg#gh-light-mode-only" alt=""></div>
 

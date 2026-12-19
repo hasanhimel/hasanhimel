@@ -75,7 +75,7 @@ def hero(theme):
 .t1{{animation-name:cyc1}}
 @keyframes cyc1{{0%,30%{{opacity:1}}34%,96%{{opacity:0}}100%{{opacity:1}}}}
 """
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Himel Hasan, software engineer. I build computer-use agents and native apps end to end.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Himel Hasan, full-stack developer. I build web, mobile and desktop apps end to end, including computer-use agents.">
 <style>{css}
 text{{fill:{t['ink']}}} .mono{{font-family:'Geist Mono',ui-monospace,monospace;fill:{t['muted']};letter-spacing:.14em}}
 .dots{{fill:{t['dot']}}}
@@ -83,11 +83,11 @@ text{{fill:{t['ink']}}} .mono{{font-family:'Geist Mono',ui-monospace,monospace;f
 <rect width="{W}" height="{H}" rx="14" fill="{t['bg']}"/>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="13.5" fill="none" stroke="{t['line']}"/>
 <g class="dots">{d}</g>
-<text class="mono" x="64" y="104" font-size="13">SOFTWARE ENGINEER · FINAL-YEAR CS · BRAC UNIVERSITY</text>
+<text class="mono" x="64" y="104" font-size="13">FULL-STACK DEVELOPER · FINAL-YEAR CS · BRAC UNIVERSITY</text>
 <text x="60" y="236" font-family="'Instrument Serif',Georgia,serif" font-size="132" font-style="normal">himel</text>
 <g font-family="'Geist',system-ui,sans-serif" font-size="27" font-weight="600">
-<text class="t1" x="64" y="296">I build computer-use agents<tspan class="caret">_</tspan></text>
-<text class="t2" x="64" y="296">Native macOS and iOS apps, end to end<tspan class="caret">_</tspan></text>
+<text class="t1" x="64" y="296">Full-stack: web, mobile and desktop<tspan class="caret">_</tspan></text>
+<text class="t2" x="64" y="296">Computer-use agents and native apps<tspan class="caret">_</tspan></text>
 <text class="t3" x="64" y="296">Open to tech roles in Bangladesh and remote<tspan class="caret">_</tspan></text>
 </g>
 <text class="mono" x="64" y="352" font-size="13">DHAKA, BANGLADESH · GRADUATING JANUARY 2027</text>
