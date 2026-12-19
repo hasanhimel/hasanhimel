@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-dark.svg?v=2#gh-dark-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end."><img src="assets/hero-light.svg?v=2#gh-light-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end.">
+<img src="assets/hero-dark.svg?v=3#gh-dark-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end."><img src="assets/hero-light.svg?v=3#gh-light-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end.">
 
 **[Portfolio](https://himelmahdi.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/himelmhasan)** · **[X](https://x.com/himelmhasan)** · **[Email](mailto:himelmahdihasan@gmail.com)**
 
@@ -10,7 +10,32 @@ I'm Himel Hasan, a full-stack developer and a computer-use agent expert, and a f
 
 I'm **open to tech roles in Bangladesh and remote**: full-stack and software development, web, AI and automation, data, QA, DevOps. I graduate in January 2027.
 
-<div align="center"><img src="assets/divider-dark.svg?v=2#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=2#gh-light-mode-only" alt=""></div>
+<div align="center"><img src="assets/divider-dark.svg?v=3#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=3#gh-light-mode-only" alt=""></div>
+
+## Computer use, in motion
+
+<div align="center">
+
+<img src="assets/demo-dark.svg?v=3#gh-dark-mode-only" alt="Animated illustration of a computer-use agent: it observes the screen, plans, clicks and types, then verifies the result."><img src="assets/demo-light.svg?v=3#gh-light-mode-only" alt="Animated illustration of a computer-use agent: it observes the screen, plans, clicks and types, then verifies the result.">
+
+</div>
+
+A computer-use agent works like a careful person at a keyboard. It **looks** at the screen, **plans** small steps, **acts** with clicks and typing, then **checks** the live screen before it moves on. Meridius runs this loop on any Mac app, in a background virtual display so your own screen is never taken over.
+
+<details>
+<summary><b>How the loop works in Meridius</b></summary>
+
+&nbsp;
+
+- **Observe:** an accessibility-driven engine reads the real interface elements of any Mac app through the Accessibility API, so it needs no per-app integration.
+- **Plan:** a two-phase planner and executor split the task into steps, and a context engine remembers what you were working on.
+- **Act:** it clicks and types with simulated user input, and decides whether to ignore, prepare, ask or act.
+- **Verify:** it checks the live screen state before each step, which is what keeps long tasks reliable.
+- **Result:** 90% task success on a 29-task suite I built (files, web, browser, native apps), at about $0.001 per task.
+
+</details>
+
+<div align="center"><img src="assets/divider-dark.svg?v=3#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=3#gh-light-mode-only" alt=""></div>
 
 ## Selected work
 
@@ -18,20 +43,20 @@ Open a card to see the project.
 
 <table>
 <tr>
-<td width="50%"><a href="https://meridiusai.vercel.app"><img src="assets/card-meridius-dark.svg?v=2#gh-dark-mode-only" alt="Meridius"><img src="assets/card-meridius-light.svg?v=2#gh-light-mode-only" alt="Meridius"></a></td>
-<td width="50%"><a href="https://github.com/hasanhimel/sentra"><img src="assets/card-sentra-dark.svg?v=2#gh-dark-mode-only" alt="Sentra"><img src="assets/card-sentra-light.svg?v=2#gh-light-mode-only" alt="Sentra"></a></td>
+<td width="50%"><a href="https://meridiusai.vercel.app"><img src="assets/card-meridius-dark.svg?v=3#gh-dark-mode-only" alt="Meridius"><img src="assets/card-meridius-light.svg?v=3#gh-light-mode-only" alt="Meridius"></a></td>
+<td width="50%"><a href="https://github.com/hasanhimel/sentra"><img src="assets/card-sentra-dark.svg?v=3#gh-dark-mode-only" alt="Sentra"><img src="assets/card-sentra-light.svg?v=3#gh-light-mode-only" alt="Sentra"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-lumina-dark.svg?v=2#gh-dark-mode-only" alt="Lumina"><img src="assets/card-lumina-light.svg?v=2#gh-light-mode-only" alt="Lumina"></a></td>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-scalify-dark.svg?v=2#gh-dark-mode-only" alt="Scalify"><img src="assets/card-scalify-light.svg?v=2#gh-light-mode-only" alt="Scalify"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-lumina-dark.svg?v=3#gh-dark-mode-only" alt="Lumina"><img src="assets/card-lumina-light.svg?v=3#gh-light-mode-only" alt="Lumina"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-scalify-dark.svg?v=3#gh-dark-mode-only" alt="Scalify"><img src="assets/card-scalify-light.svg?v=3#gh-light-mode-only" alt="Scalify"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://getfazr.vercel.app"><img src="assets/card-fazr-dark.svg?v=2#gh-dark-mode-only" alt="Fazr"><img src="assets/card-fazr-light.svg?v=2#gh-light-mode-only" alt="Fazr"></a></td>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-music-dark.svg?v=2#gh-dark-mode-only" alt="MusicContextAI"><img src="assets/card-music-light.svg?v=2#gh-light-mode-only" alt="MusicContextAI"></a></td>
+<td width="50%"><a href="https://getfazr.vercel.app"><img src="assets/card-fazr-dark.svg?v=3#gh-dark-mode-only" alt="Fazr"><img src="assets/card-fazr-light.svg?v=3#gh-light-mode-only" alt="Fazr"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-music-dark.svg?v=3#gh-dark-mode-only" alt="MusicContextAI"><img src="assets/card-music-light.svg?v=3#gh-light-mode-only" alt="MusicContextAI"></a></td>
 </tr>
 </table>
 
-<div align="center"><img src="assets/divider-dark.svg?v=2#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=2#gh-light-mode-only" alt=""></div>
+<div align="center"><img src="assets/divider-dark.svg?v=3#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=3#gh-light-mode-only" alt=""></div>
 
 ## Open a section
 
@@ -75,6 +100,6 @@ Open a card to see the project.
 
 </details>
 
-<div align="center"><img src="assets/divider-dark.svg?v=2#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=2#gh-light-mode-only" alt=""></div>
+<div align="center"><img src="assets/divider-dark.svg?v=3#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=3#gh-light-mode-only" alt=""></div>
 
 <sub>The design follows [himelmahdi.vercel.app](https://himelmahdi.vercel.app): square dither dots, Geist, Geist Mono and Instrument Serif. The animated images are generated by <code>scripts/build_assets.py</code>. Fonts are under the SIL Open Font License.</sub>
