@@ -1,50 +1,29 @@
-<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-hero-dark.svg?v=6"><img src="assets/site-hero-light.svg?v=6" alt="Himel Hasan. Full-stack developer and computer-use agent expert. I build computer-use agents that do real work on your computer." width="100%"></picture></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-hero-dark.svg?v=7"><img src="assets/v2-hero-light.svg?v=7" alt="Himel Hasan. Full-stack developer and computer-use agent expert. I teach software to use a computer like you do." width="100%"></picture></a>
 
-<p align="center"><b><a href="https://himelmahdi.vercel.app">Portfolio</a></b> · <b><a href="https://www.linkedin.com/in/himelmhasan">LinkedIn</a></b> · <b><a href="https://x.com/himelmhasan">X</a></b> · <b><a href="mailto:himelmahdihasan@gmail.com">Email</a></b></p>
+<p align="center"><b><a href="https://himelmahdi.vercel.app">Portfolio</a></b> &nbsp;·&nbsp; <b><a href="https://www.linkedin.com/in/himelmhasan">LinkedIn</a></b> &nbsp;·&nbsp; <b><a href="https://x.com/himelmhasan">X</a></b> &nbsp;·&nbsp; <b><a href="mailto:himelmahdihasan@gmail.com">himelmahdihasan@gmail.com</a></b></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-hdr-demo-dark.svg?v=6"><img src="assets/site-hdr-demo-light.svg?v=6" alt="How an agent uses a computer. Watch the loop: observe, plan, act, verify." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-ticker-dark.svg?v=7"><img src="assets/v2-ticker-light.svg?v=7" alt="Stack: Swift, SwiftUI, AppKit, Accessibility API, TypeScript, React, Next.js, Node.js, Electron, Three.js, Python, FastAPI, PyTorch, PostgreSQL, Supabase and more." width="100%"></picture>
 
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.svg?v=6"><img src="assets/demo-light.svg?v=6" alt="Animated illustration of a computer-use agent: it observes the screen, plans, clicks and types, then verifies the result." width="100%"></picture>
-
-</div>
-
-A computer-use agent works like a careful person at a keyboard. It **looks** at the screen, **plans** small steps, **acts** with clicks and typing, then **checks** the live screen before it moves on. Meridius runs this loop on any Mac app, in a background virtual display so your own screen is never taken over.
-
-<details>
-<summary><b>How the loop works in Meridius</b></summary>
-
-&nbsp;
-
-- **Observe:** an accessibility-driven engine reads the real interface elements of any Mac app through the Accessibility API, so it needs no per-app integration.
-- **Plan:** a two-phase planner and executor split the task into steps, and a context engine remembers what you were working on.
-- **Act:** it clicks and types with simulated user input, and decides whether to ignore, prepare, ask or act.
-- **Verify:** it checks the live screen state before each step, which is what keeps long tasks reliable.
-- **Result:** 90% task success on a 29-task suite I built (files, web, browser, native apps), at about $0.001 per task.
-
-</details>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-hdr-work-dark.svg?v=6"><img src="assets/site-hdr-work-light.svg?v=6" alt="Things I've built. A stack of apps for macOS, iOS and the desktop, a thesis, and a few research projects." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-hdr-work-dark.svg?v=7"><img src="assets/v2-hdr-work-light.svg?v=7" alt="Built. Shipped. Measured. Agents that operate real apps, native apps for iPhone and Mac, and a model that listens to music." width="100%"></picture>
 
 <p align="center">
-<a href="https://meridiusai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-meridius-dark.svg?v=6"><img src="assets/site-card-meridius-light.svg?v=6" alt="Meridius" width="49%"></picture></a>
-<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-lumina-dark.svg?v=6"><img src="assets/site-card-lumina-light.svg?v=6" alt="Lumina" width="49%"></picture></a>
+<a href="https://meridiusai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-meridius-dark.svg?v=7"><img src="assets/v2-card-meridius-light.svg?v=7" alt="Meridius" width="49%"></picture></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-lumina-dark.svg?v=7"><img src="assets/v2-card-lumina-light.svg?v=7" alt="Lumina" width="49%"></picture></a>
 <br>
-<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-scalify-dark.svg?v=6"><img src="assets/site-card-scalify-light.svg?v=6" alt="Scalify" width="49%"></picture></a>
-<a href="https://getfazr.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-fazr-dark.svg?v=6"><img src="assets/site-card-fazr-light.svg?v=6" alt="Fazr" width="49%"></picture></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-scalify-dark.svg?v=7"><img src="assets/v2-card-scalify-light.svg?v=7" alt="Scalify" width="49%"></picture></a>
+<a href="https://getfazr.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-fazr-dark.svg?v=7"><img src="assets/v2-card-fazr-light.svg?v=7" alt="Fazr" width="49%"></picture></a>
 <br>
-<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-rise-dark.svg?v=6"><img src="assets/site-card-rise-light.svg?v=6" alt="Rise" width="49%"></picture></a>
-<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-nexar-dark.svg?v=6"><img src="assets/site-card-nexar-light.svg?v=6" alt="Nexar" width="49%"></picture></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-rise-dark.svg?v=7"><img src="assets/v2-card-rise-light.svg?v=7" alt="Rise" width="49%"></picture></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-nexar-dark.svg?v=7"><img src="assets/v2-card-nexar-light.svg?v=7" alt="Nexar" width="49%"></picture></a>
 <br>
-<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-music-dark.svg?v=6"><img src="assets/site-card-music-light.svg?v=6" alt="MusicContextAI" width="49%"></picture></a>
-<a href="https://github.com/hasanhimel/sentra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-card-sentra-dark.svg?v=6"><img src="assets/site-card-sentra-light.svg?v=6" alt="Sentra" width="49%"></picture></a>
+<a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-music-dark.svg?v=7"><img src="assets/v2-card-music-light.svg?v=7" alt="MusicContextAI" width="49%"></picture></a>
+<a href="https://github.com/hasanhimel/sentra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-card-sentra-dark.svg?v=7"><img src="assets/v2-card-sentra-light.svg?v=7" alt="Sentra" width="49%"></picture></a>
 <br>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-small-dark.svg?v=6"><img src="assets/site-small-light.svg?v=6" alt="And some smaller projects: Obesity Level Classification, Mini-Minecraft, Agro-Consultation, Hotel Management." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-side-dark.svg?v=7"><img src="assets/v2-side-light.svg?v=7" alt="Side quests: Obesity Level Classification, Mini-Minecraft, Agro-Consultation, Hotel Management." width="100%"></picture>
 
-## More about me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-honors-dark.svg?v=7"><img src="assets/v2-honors-light.svg?v=7" alt="Honors: Aspire Leaders Program (2024), Duke of Edinburgh's International Award Bronze and Best Camp Leader (2024), National Merit Scholarship (2018, 2020), National Topper SSC Mathematics (2018)." width="100%"></picture>
 
 <details>
 <summary><b>What I work with</b></summary>
@@ -54,7 +33,7 @@ A computer-use agent works like a careful person at a keyboard. It **looks** at 
 | | |
 |---|---|
 | **Languages** | Python, Swift, TypeScript, JavaScript, C, PHP, SQL (PostgreSQL, SQLite, MySQL), HTML and CSS |
-| **Agents and LLMs** | Tool-using LLM agents, computer-use agents, planner-executor loops, multi-provider fallbacks, Gemini Live (real-time voice), browser automation |
+| **Agents and LLMs** | Computer-use agents, tool-using LLM agents, planner-executor loops, multi-provider fallbacks, Gemini Live (real-time voice), browser automation |
 | **Web and desktop** | React, Next.js, Node.js, Express, Electron, Three.js, REST APIs, WebSockets |
 | **Apple platforms** | SwiftUI, AppKit, Accessibility API, Vision, WidgetKit, ActivityKit, SwiftData |
 | **Machine learning** | PyTorch, PyTorch Geometric, Transformers, scikit-learn, graph neural networks, audio DSP |
@@ -63,20 +42,7 @@ A computer-use agent works like a careful person at a keyboard. It **looks** at 
 </details>
 
 <details>
-<summary><b>Education and honors</b></summary>
-
-&nbsp;
-
-- **BSc in Computer Science and Engineering**, BRAC University, Dhaka (January 2023 to January 2027, expected)
-- **Aspire Leaders Program**, Aspire Institute, with Harvard Business School faculty (January to April 2024)
-- The Duke of Edinburgh's International Award, Bronze Medal and Best Camp Leader (2024)
-- National Topper, Bangladesh SSC Board Exams: Subject Excellence in Mathematics (2018)
-- National Merit Scholarship, SSC Board (2018) and HSC Board (2020)
-
-</details>
-
-<details>
-<summary><b>Open to</b></summary>
+<summary><b>Where I can work</b></summary>
 
 &nbsp;
 
@@ -86,10 +52,10 @@ A computer-use agent works like a careful person at a keyboard. It **looks** at 
 
 </details>
 
-<a href="mailto:himelmahdihasan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-contact-dark.svg?v=6"><img src="assets/site-contact-light.svg?v=6" alt="Hiring, or just want to chat? Say hi. himelmahdihasan@gmail.com" width="100%"></picture></a>
+<a href="mailto:himelmahdihasan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-closing-dark.svg?v=7"><img src="assets/v2-closing-light.svg?v=7" alt="Give me the boring part of your job. I'll build the agent that does it." width="100%"></picture></a>
 
-<p align="center"><a href="https://github.com/hasanhimel">GitHub</a> · <a href="https://www.linkedin.com/in/himelmhasan">LinkedIn</a> · <a href="https://x.com/himelmhasan">X</a> · <a href="https://himelmahdi.vercel.app">Portfolio</a> · <a href="https://meridiusai.vercel.app">Meridius</a></p>
+<p align="center"><b><a href="https://himelmahdi.vercel.app">Portfolio</a></b> &nbsp;·&nbsp; <b><a href="https://www.linkedin.com/in/himelmhasan">LinkedIn</a></b> &nbsp;·&nbsp; <b><a href="https://x.com/himelmhasan">X</a></b> &nbsp;·&nbsp; <b><a href="mailto:himelmahdihasan@gmail.com">himelmahdihasan@gmail.com</a></b></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-footer-dark.svg?v=6"><img src="assets/site-footer-light.svg?v=6" alt="himel" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2-footer-dark.svg?v=7"><img src="assets/v2-footer-light.svg?v=7" alt="himel" width="100%"></picture>
 
-<p align="center"><sub>© 2026 Himel Hasan. The design follows <a href="https://himelmahdi.vercel.app">himelmahdi.vercel.app</a>: square dither dots, Geist, Geist Mono and Instrument Serif (SIL Open Font License). The images are generated by <code>scripts/build_site.py</code>; the hero is a dither of the portrait on my portfolio.</sub></p>
+<p align="center"><sub>© 2026 Himel Hasan · Dither design from <a href="https://himelmahdi.vercel.app">himelmahdi.vercel.app</a> · Every image here is animated SVG built by <code>scripts/build_v2.py</code></sub></p>
