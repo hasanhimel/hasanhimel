@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-dark.svg#gh-dark-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end."><img src="assets/hero-light.svg#gh-light-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end.">
+<img src="assets/hero-dark.svg?v=2#gh-dark-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end."><img src="assets/hero-light.svg?v=2#gh-light-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end.">
 
 **[Portfolio](https://himelmahdi.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/himelmhasan)** · **[X](https://x.com/himelmhasan)** · **[Email](mailto:himelmahdihasan@gmail.com)**
 
@@ -10,7 +10,7 @@ I'm Himel Hasan, a full-stack developer and a computer-use agent expert, and a f
 
 I'm **open to tech roles in Bangladesh and remote**: full-stack and software development, web, AI and automation, data, QA, DevOps. I graduate in January 2027.
 
-<div align="center"><img src="assets/divider-dark.svg#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg#gh-light-mode-only" alt=""></div>
+<div align="center"><img src="assets/divider-dark.svg?v=2#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=2#gh-light-mode-only" alt=""></div>
 
 ## Selected work
 
@@ -18,20 +18,20 @@ Open a card to see the project.
 
 <table>
 <tr>
-<td width="50%"><a href="https://meridiusai.vercel.app"><img src="assets/card-meridius-dark.svg#gh-dark-mode-only" alt="Meridius"><img src="assets/card-meridius-light.svg#gh-light-mode-only" alt="Meridius"></a></td>
-<td width="50%"><a href="https://github.com/hasanhimel/sentra"><img src="assets/card-sentra-dark.svg#gh-dark-mode-only" alt="Sentra"><img src="assets/card-sentra-light.svg#gh-light-mode-only" alt="Sentra"></a></td>
+<td width="50%"><a href="https://meridiusai.vercel.app"><img src="assets/card-meridius-dark.svg?v=2#gh-dark-mode-only" alt="Meridius"><img src="assets/card-meridius-light.svg?v=2#gh-light-mode-only" alt="Meridius"></a></td>
+<td width="50%"><a href="https://github.com/hasanhimel/sentra"><img src="assets/card-sentra-dark.svg?v=2#gh-dark-mode-only" alt="Sentra"><img src="assets/card-sentra-light.svg?v=2#gh-light-mode-only" alt="Sentra"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-lumina-dark.svg#gh-dark-mode-only" alt="Lumina"><img src="assets/card-lumina-light.svg#gh-light-mode-only" alt="Lumina"></a></td>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-scalify-dark.svg#gh-dark-mode-only" alt="Scalify"><img src="assets/card-scalify-light.svg#gh-light-mode-only" alt="Scalify"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-lumina-dark.svg?v=2#gh-dark-mode-only" alt="Lumina"><img src="assets/card-lumina-light.svg?v=2#gh-light-mode-only" alt="Lumina"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-scalify-dark.svg?v=2#gh-dark-mode-only" alt="Scalify"><img src="assets/card-scalify-light.svg?v=2#gh-light-mode-only" alt="Scalify"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://getfazr.vercel.app"><img src="assets/card-fazr-dark.svg#gh-dark-mode-only" alt="Fazr"><img src="assets/card-fazr-light.svg#gh-light-mode-only" alt="Fazr"></a></td>
-<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-music-dark.svg#gh-dark-mode-only" alt="MusicContextAI"><img src="assets/card-music-light.svg#gh-light-mode-only" alt="MusicContextAI"></a></td>
+<td width="50%"><a href="https://getfazr.vercel.app"><img src="assets/card-fazr-dark.svg?v=2#gh-dark-mode-only" alt="Fazr"><img src="assets/card-fazr-light.svg?v=2#gh-light-mode-only" alt="Fazr"></a></td>
+<td width="50%"><a href="https://himelmahdi.vercel.app"><img src="assets/card-music-dark.svg?v=2#gh-dark-mode-only" alt="MusicContextAI"><img src="assets/card-music-light.svg?v=2#gh-light-mode-only" alt="MusicContextAI"></a></td>
 </tr>
 </table>
 
-<div align="center"><img src="assets/divider-dark.svg#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg#gh-light-mode-only" alt=""></div>
+<div align="center"><img src="assets/divider-dark.svg?v=2#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=2#gh-light-mode-only" alt=""></div>
 
 ## Open a section
 
@@ -75,6 +75,6 @@ Open a card to see the project.
 
 </details>
 
-<div align="center"><img src="assets/divider-dark.svg#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg#gh-light-mode-only" alt=""></div>
+<div align="center"><img src="assets/divider-dark.svg?v=2#gh-dark-mode-only" alt=""><img src="assets/divider-light.svg?v=2#gh-light-mode-only" alt=""></div>
 
 <sub>The design follows [himelmahdi.vercel.app](https://himelmahdi.vercel.app): square dither dots, Geist, Geist Mono and Instrument Serif. The animated images are generated by <code>scripts/build_assets.py</code>. Fonts are under the SIL Open Font License.</sub>
