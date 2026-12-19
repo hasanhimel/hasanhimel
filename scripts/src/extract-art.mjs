@@ -1,0 +1,10 @@
+import { chromium } from '/Users/himelhasan/Desktop/career-ops/node_modules/playwright/index.mjs';
+import { writeFileSync } from 'fs';
+const ARTS = ['meridius','lumina','scalify','fazr','rise','nexar','music','verify'];
+const b = await chromium.launch(); const p = await b.newPage();
+await p.goto('file:///private/tmp/claude-501/s/550738956269/scratchpad/profile/exact/page.html');
+const res = {};
+for (const a of ARTS) res[a] = await p.evaluate(([a]) => window.frames(a, 80, 36, 0.92, 36), [a]);
+res.act = await p.evaluate(() => window.frames('act', 72, 45, 0.92, 36));
+writeFileSync('frames.json', JSON.stringify(res)); await b.close();
+console.log(Object.entries(res).map(([k,v])=>k+':'+v[0].reduce((s,x)=>s+x.length,0)).join(' '));

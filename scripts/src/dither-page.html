@@ -1,0 +1,25 @@
+<!doctype html><html><body><script src="dotart.js"></script><script>
+// Exact copy of DitherCanvas's BAYER8 + render loop and DotArt's paint (himelmahdi-portfolio).
+const BAYER8 = (() => { let cur = [[0]];
+  for (let size = 1; size < 8; size *= 2) { const next = Array.from({ length: size * 2 }, () => new Array(size * 2).fill(0));
+    for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) { const v = cur[y][x] * 4;
+      next[y][x] = v; next[y][x + size] = v + 2; next[y + size][x] = v + 3; next[y + size][x + size] = v + 1; }
+    cur = next; }
+  return cur.map((r) => r.map((v) => (v + 0.5) / 64)); })();
+window.frames = (name, cols, rows, fill, n) => {
+  const off = document.createElement('canvas'); off.width = cols; off.height = rows;
+  const octx = off.getContext('2d', { willReadFrequently: true }); const out = [];
+  for (let k = 0; k < n; k++) {
+    octx.setTransform(1, 0, 0, 1, 0, 0); octx.fillStyle = '#000'; octx.fillRect(0, 0, cols, rows);
+    const s = Math.min(cols / ART_W, rows / ART_H) * fill;
+    octx.setTransform(s, 0, 0, s, (cols - ART_W * s) / 2, (rows - ART_H * s) / 2);
+    drawArt(name, octx, k / n);
+    const data = octx.getImageData(0, 0, cols, rows).data; const buckets = [[], [], [], []];
+    for (let y = 0; y < rows; y++) { const brow = BAYER8[y & 7];
+      for (let x = 0; x < cols; x++) { const v = data[(y * cols + x) * 4] / 255;
+        if (v > brow[x & 7]) buckets[Math.min(3, (v * 4) | 0)].push([x, y]); } }
+    out.push(buckets);
+  }
+  return out;
+};
+</script></body></html>
