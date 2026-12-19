@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/hero-dark.svg#gh-dark-mode-only" alt="Himel Hasan, full-stack developer. I build web, mobile and desktop apps end to end, including computer-use agents."><img src="assets/hero-light.svg#gh-light-mode-only" alt="Himel Hasan, full-stack developer. I build web, mobile and desktop apps end to end, including computer-use agents.">
+<img src="assets/hero-dark.svg#gh-dark-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end."><img src="assets/hero-light.svg#gh-light-mode-only" alt="Himel Hasan, full-stack developer and computer-use agent expert. I build web, mobile and desktop apps end to end.">
 
 **[Portfolio](https://himelmahdi.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/himelmhasan)** · **[X](https://x.com/himelmhasan)** · **[Email](mailto:himelmahdihasan@gmail.com)**
 
 </div>
 
-I'm Himel Hasan, a full-stack developer and final-year CS student at BRAC University in Dhaka. I build web, desktop and native macOS and iOS apps end to end, including computer-use agents, and I like measuring them: my main project, Meridius, reached 90% task success on a 29-task suite I wrote, at about $0.001 per task.
+I'm Himel Hasan, a full-stack developer and a computer-use agent expert, and a final-year CS student at BRAC University in Dhaka. Computer-use agents, software that operates real apps through the screen and the accessibility layer, are my deepest skill. I also build web, desktop and native macOS and iOS apps end to end, and I like measuring them: my main project, Meridius, reached 90% task success on a 29-task suite I wrote, at about $0.001 per task.
 
 I'm **open to tech roles in Bangladesh and remote**: full-stack and software development, web, AI and automation, data, QA, DevOps. I graduate in January 2027.
 
