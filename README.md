@@ -17,6 +17,8 @@
 <a href="https://himelmahdi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3-card-music-dark.svg?v=8"><img src="assets/v3-card-music-light.svg?v=8" alt="MusicContextAI" width="49%"></picture></a>
 <a href="https://github.com/hasanhimel/sentra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3-card-sentra-dark.svg?v=8"><img src="assets/v3-card-sentra-light.svg?v=8" alt="Sentra" width="49%"></picture></a>
 <br>
+<a href="https://github.com/hasanhimel/medpass"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3-card-medpass-dark.svg?v=8"><img src="assets/v3-card-medpass-light.svg?v=8" alt="MedPass" width="49%"></picture></a>
+<br>
 </p>
 
 <p align="center"><sub><b>Smaller ones:</b> Obesity Level Classification (scikit-learn, 99% accuracy) · Mini-Minecraft (Three.js) · Agro-Consultation (MERN) · Hotel Management (PHP + MySQL)</sub></p>
@@ -28,9 +30,10 @@
 
 | | |
 |---|---|
-| **Languages** | Python, Swift, TypeScript, JavaScript, C, PHP, SQL |
+| **Languages** | Java, Python, Swift, TypeScript, JavaScript, C, PHP, SQL |
 | **Agents** | Computer-use agents, tool-using LLM agents, planner-executor loops, browser automation, Gemini Live |
 | **Web and desktop** | React, Next.js, Node.js, Express, Electron, Three.js, WebSockets |
+| **Backend** | Spring Boot, FastAPI, REST APIs, JUnit, pytest, Flyway |
 | **Apple** | SwiftUI, AppKit, Accessibility API, Vision, WidgetKit, ActivityKit, SwiftData |
 | **ML** | PyTorch, PyTorch Geometric, Transformers, scikit-learn |
 | **Data and tools** | PostgreSQL, SQLite, MySQL, Supabase, MongoDB Atlas, Git, GitHub Actions, GCP, Figma |

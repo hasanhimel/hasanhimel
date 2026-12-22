@@ -504,6 +504,37 @@ const ART                        = {
     lines(c, 37, 25, 16, 3, 3, 0.6);
     cursor(c, 38 + loop(t) * 12, 24 + loop(t + 0.3) * 6, 0.8);
   },
+  medpass: (c, t) => {
+    // a capsule, and three doses that get ticked one after another
+    c.save();
+    c.translate(20, 20);
+    c.rotate(-0.7);
+    rrect(c, -15, -6.5, 30, 13, 6.5);
+    c.fillStyle = g(0.22);
+    c.fill();
+    c.save();
+    c.clip();
+    c.fillStyle = g(0.85);
+    c.fillRect(0, -7, 16, 14);
+    c.restore();
+    c.lineWidth = 1.2;
+    c.strokeStyle = g(1);
+    rrect(c, -15, -6.5, 30, 13, 6.5);
+    c.stroke();
+    c.restore();
+    const done = Math.floor(t * 4);
+    for (let i = 0; i < 3; i++) {
+      const y = 8 + i * 9;
+      rrect(c, 38, y, 6, 6, 1.2);
+      c.fillStyle = g(i < done ? 1 : 0.15);
+      c.fill();
+      c.lineWidth = 1;
+      c.strokeStyle = g(1);
+      c.stroke();
+      c.fillStyle = g(i < done ? 0.9 : 0.45);
+      c.fillRect(47, y + 2, i === 1 ? 10 : 13, 2);
+    }
+  },
   verify: (c, t) => {
     c.beginPath();
     c.arc(32, 20, 15, 0, Math.PI * 2);

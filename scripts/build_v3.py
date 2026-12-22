@@ -83,6 +83,7 @@ CARDS = [
  ("nexar", "nexar", "Nexar", "", "Turns Discord, Classroom, Gmail and Notion into one study plan.", "Electron · React · SQLite", "Desktop", 4.95),
  ("music", "music", "MusicContextAI", "", "Hears a song and reads its lyrics at once to read the mood.", "PyTorch · GraphSAGE · DistilBERT", "Research", 5.3),
  ("sentra", "verify", "Sentra", "Open source", "Stops scam payments before the money leaves a mobile wallet.", "Python · FastAPI · scikit-learn", "Python", 3.6),
+ ("medpass", "medpass", "MedPass", "Open source", "Blocks double doses, and catches notes that disagree with the medicine record.", "Java · Spring Boot · PostgreSQL", "Java", 4.0),
 ]
 def wrap(s, n):
     out, cur = [], ""

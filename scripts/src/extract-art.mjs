@@ -1,6 +1,6 @@
 import { chromium } from '/Users/himelhasan/Desktop/career-ops/node_modules/playwright/index.mjs';
 import { writeFileSync } from 'fs';
-const ARTS = ['meridius','lumina','scalify','fazr','rise','nexar','music','verify'];
+const ARTS = ['meridius','lumina','scalify','fazr','rise','nexar','music','verify','medpass'];
 const b = await chromium.launch(); const p = await b.newPage();
 await p.goto('file:///private/tmp/claude-501/s/550738956269/scratchpad/profile/exact/page.html');
 const res = {};
